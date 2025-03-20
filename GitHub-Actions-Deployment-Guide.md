@@ -1,3 +1,7 @@
+This guide provides a step-by-step process to deploy an ASP.NET MVC application using GitHub Actions. It covers setting up an Azure App Service, configuring GitHub repository secrets, creating a deployment workflow, and ensuring a successful deployment.
+
+Follow the steps below to deploy your project:
+
 ---
 
 ### **Step 1: Create an App Service in the Azure Portal**  
