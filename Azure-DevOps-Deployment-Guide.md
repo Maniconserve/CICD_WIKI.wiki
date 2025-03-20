@@ -1,8 +1,8 @@
 This guide walks you through the step-by-step process of deploying an ASP.NET MVC application using Azure DevOps. It covers setting up a project, creating pipelines, configuring Azure subscriptions, and finally, deploying the application.
 
 Follow the steps below to successfully deploy your project:
----
 
+---
 ### **Step 1:**  
 First, go to **Azure DevOps Organizations**.  
 
