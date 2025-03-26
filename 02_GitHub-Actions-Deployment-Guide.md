@@ -41,7 +41,7 @@ Follow the steps below to deploy your project:
 
 ### **Step 6: Download the Publish Profile Again**  
 - Click **Download Publish Profile** once more.  
-- If the download does not start, try refreshing the page and retrying.  
+- If the download does not start, try refreshing the page and retry.  
 
 ![image](https://github.com/user-attachments/assets/f01c30c3-659f-47e0-b247-ef25f6709e07)  
 
